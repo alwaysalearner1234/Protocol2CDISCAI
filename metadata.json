@@ -1,0 +1,6 @@
+{
+  "name": "Protocol2CDISC AI",
+  "description": "Digital Data Flow workbench converting CDISC USDM v4 protocols and ICH M11 documents into validated eCRF specs, Collation Lists, Edit Checks, SDTM metadata, DTAs, and DMPs with bidirectional Study Knowledge Graph lineage and 5-persona CDO sign-off.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
